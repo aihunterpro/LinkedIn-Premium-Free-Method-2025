@@ -6,4 +6,4 @@ However, we are currently using a Student Developer Pack injection method that i
 
 We do not post the method publicly to prevent patching.
 
-Get the invite here: https://chat.whatsapp.com/DdHNasr4Md8AiKyNG700g4
+Get the invite here: [Click to Join WhatsApp](https://chat.whatsapp.com/DdHNasr4Md8AiKyNG700g4)
